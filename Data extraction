@@ -1,0 +1,74 @@
+-- ETL – Data Extraction Assignment Solution
+
+
+-- Question 1: Describe different types of data sources used in ETL with suitable examples.
+-- Answer:
+-- 1. Relational Databases: Structured data stored in tables.
+--    Examples: MySQL, PostgreSQL, Oracle.
+--    Used for extracting transactional and operational data.
+--
+-- 2. Flat Files: Data stored in file formats.
+--    Examples: CSV, TXT, Excel.
+--    Commonly used for reports and data exchange.
+--
+-- 3. APIs: Interfaces that allow systems to communicate.
+--    Examples: REST APIs, JSON/XML APIs.
+--    Used for real-time or near real-time data extraction.
+--
+-- 4. Data Warehouses / Data Lakes: Centralized analytical storage.
+--    Examples: Snowflake, Redshift, BigQuery, AWS S3.
+--
+-- 5. Streaming Sources: Continuous flow of data.
+--    Examples: Kafka, Kinesis.
+--    Used for real-time analytics.
+
+-- Question 2: What is data extraction? Explain its role in the ETL pipeline.
+-- Answer:
+-- Data extraction is the process of retrieving data from source systems.
+-- It is the first step in the ETL pipeline.
+-- Accurate extraction ensures reliable transformation and loading.
+-- Poor extraction leads to incorrect analytics and reporting.
+
+-- Question 3: Explain the difference between CSV and Excel in terms of extraction and ETL usage.
+-- Answer:
+-- CSV files are plain text, lightweight, and faster to process.
+-- Excel files are binary and slower for large datasets.
+-- CSV is preferred in ETL pipelines due to better performance and scalability.
+-- Excel is mainly used for small datasets and manual analysis.
+
+-- Question 4: Explain the steps involved in extracting data from a relational database.
+-- Answer:
+-- 1. Identify source database and required tables.
+-- 2. Establish secure database connection.
+-- 3. Write SELECT queries for data extraction.
+-- 4. Apply filters such as date ranges or incremental logic.
+-- 5. Validate extracted data for accuracy.
+-- 6. Store data in staging or intermediate storage.
+
+-- Question 5: Explain three common challenges faced during data extraction.
+-- Answer:
+-- 1. Large data volume causing performance issues.
+-- 2. Poor data quality such as missing or inconsistent values.
+-- 3. Impact on production systems due to heavy queries.
+
+-- Question 6: What are APIs? Explain how APIs help in real-time data extraction.
+-- Answer:
+-- APIs are interfaces that allow applications to communicate.
+-- They enable real-time or near real-time data access.
+-- APIs support structured data formats like JSON and XML.
+-- Widely used for live dashboards and streaming systems.
+
+-- Question 7: Why are databases preferred for enterprise-level data extraction?
+-- Answer:
+-- Databases support large-scale data processing.
+-- They ensure data integrity and consistency.
+-- Databases allow incremental extraction using timestamps or IDs.
+-- Provide better security and access control.
+
+-- Question 8: What steps should an ETL developer take when extracting data from large CSV files (1GB+)?
+-- Answer:
+-- 1. Read data in chunks instead of loading the full file.
+-- 2. Validate schema and data types early.
+-- 3. Use parallel processing if possible.
+-- 4. Compress and partition files.
+-- 5. Log errors and handle failures gracefully.
